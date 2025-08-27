@@ -26,11 +26,6 @@
 	<li><a href="lista/atividade22.php">atividade22</a></li>
 	<li><a href="lista/atividade23.php">atividade23</a></li>
         <li><a href="lista/atividade24.php">atividade24</a></li>
-	<li><a href="lista/atividade25.php">atividade25</a></li>
-	<li><a href="lista/atividade26.php">atividade26</a></li>
-	<li><a href="lista/atividade27.php">atividade27</a></li>
-	<li><a href="lista/atividade28.php">atividade28</a></li>
-	<li><a href="lista/atividade29.php">atividade29</a></li>
-	<li><a href="lista/atividade30.php">atividade30</a></li>
+        <p>novo arquivo para o git</p>
     </ul>';
 ?>
